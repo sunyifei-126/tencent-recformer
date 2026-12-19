@@ -1,0 +1,16 @@
+.venv/
+.env*
+*.py[cod]
+*.egg-info/
+__pycache__/
+build/
+dist/
+.ruff_cache/
+.pytest_cache/
+.DS_Store
+artifacts/
+data/
+*.pt
+*.pth
+*.csv
+*.zip

@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tencent-recformer"
+version = "0.1.0"
+description = "RecFormer in PyTorch for multi-domain ad ranking with reusable user encodings and target-aware memory"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = ["torch>=2.4"]
+
+[project.optional-dependencies]
+dev = ["numpy>=1.26", "pytest>=8", "ruff>=0.11", "build>=1.2", "setuptools>=77"]
+
+[project.urls]
+Paper = "https://arxiv.org/abs/2612.26106"
+
+[project.scripts]
+recformer = "recformer_rank.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 96
+
+[tool.ruff.lint]
+select = ["E4","E7","E9","F","B","I"]
